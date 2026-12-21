@@ -1,0 +1,109 @@
+{
+  "collapseChangelog": false,
+  "quietStartup": true,
+  "theme": "system",
+  "lastChangelogVersion": "1.10.0",
+  "defaultProvider": "__PROVIDER__",
+  "defaultModel": "__MODEL__",
+  "hideThinkingBlock": true,
+  "defaultTools": [
+    "+codemode"
+  ],
+  "packages": [
+    {
+      "source": "npm:pi-better-harness",
+      "extensions": [
+        "!extensions/minimal-output/index.ts"
+      ]
+    },
+    {
+      "source": "npm:pi-web-access",
+      "extensions": []
+    },
+    "npm:pi-context-view",
+    "npm:@narumitw/pi-plan-mode",
+    {
+      "source": "npm:@johansja/pi-permission-gate",
+      "extensions": []
+    },
+    "npm:@foxfirecodes/pi-usage"
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-better-harness\",\"scope\":\"user\"}": "0.81.4",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
+    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.10.0",
+    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.67.0",
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.6.2",
+    "{\"source\":\"npm:@foxfirecodes/pi-usage\",\"scope\":\"user\"}": "0.1.1"
+  },
+  "piBetterHarness": {
+    "toolStyle": {
+      "version": 1,
+      "enabled": true
+    },
+    "navigatorView": "tree",
+    "subagents": {
+      "executionMode": "managed",
+      "defaultModel": "__PROVIDER__/__MODEL__",
+      "tierPolicy": {
+        "efficient": {
+          "members": [
+            "__PROVIDER__/__MODEL__"
+          ],
+          "candidates": [
+            {
+              "model": "__PROVIDER__/__MODEL__",
+              "crossProvider": false
+            }
+          ]
+        },
+        "balanced": {
+          "members": [
+            "__PROVIDER__/__MODEL__"
+          ],
+          "candidates": [
+            {
+              "model": "__PROVIDER__/__MODEL__",
+              "crossProvider": false
+            }
+          ]
+        },
+        "frontier": {
+          "members": [
+            "__PROVIDER__/__MODEL__"
+          ],
+          "candidates": [
+            {
+              "model": "__PROVIDER__/__MODEL__",
+              "crossProvider": false
+            }
+          ]
+        }
+      }
+    }
+  },
+  "permissionGate": {
+    "model": "__PROVIDER__/__MODEL__",
+    "blockLevel": "high",
+    "fallback": "confirm",
+    "maxTokens": 4096,
+    "temperature": 0
+  },
+  "steeringMode": "all",
+  "followUpMode": "all",
+  "cacheWarming": "streaming",
+  "defaultProjectTrust": "always",
+  "warnings": {
+    "anthropicExtraUsage": true
+  },
+  "notices": {
+    "cacheMisses": true,
+    "cacheWarming": true,
+    "compactionCosts": true,
+    "reasoningDrops": true
+  },
+  "markdown": {
+    "mermaid": "streaming"
+  },
+  "extensions": []
+}

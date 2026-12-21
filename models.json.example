@@ -1,0 +1,19 @@
+{
+  "providers": {
+    "private": {
+      "api": "openai-completions",
+      "baseUrl": "https://your-private-endpoint.internal/v1",
+      "apiKey": "!pass api/private",
+      "models": [
+        {
+          "id": "your-model-id",
+          "name": "Your Private Model",
+          "reasoning": false,
+          "input": ["text"],
+          "contextWindow": 131072,
+          "maxTokens": 16384
+        }
+      ]
+    }
+  }
+}

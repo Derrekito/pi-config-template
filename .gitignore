@@ -1,0 +1,23 @@
+# Never commit credentials, local state, or transcripts if this repo is ever symlinked/copied into ~/.pi/agent
+auth.json
+models.json
+models-store.json
+web-search.json
+trust.json
+server-registration-v1.json
+pi-permission-gate.jsonl
+settings.json.bak-*
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+sessions/
+subagents/
+server/
+managed-runtime/
+runtime-generations-wave0/
+runtime-read-repair/
+embedded-shared-background-v1/
+*-admission/
+web-local-sessions/
+npm/node_modules/
+.DS_Store

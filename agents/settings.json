@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "defaults": {
+    "role.explorer": {
+      "model": "__PROVIDER__/__MODEL__",
+      "effort": "low"
+    },
+    "role.researcher": {
+      "model": "__PROVIDER__/__MODEL__",
+      "effort": "medium"
+    },
+    "role.developer": {
+      "model": "__PROVIDER__/__MODEL__",
+      "effort": "high"
+    },
+    "role.product-manager": {
+      "model": "__PROVIDER__/__MODEL__",
+      "effort": "medium"
+    },
+    "role.reviewer": {
+      "model": "__PROVIDER__/__MODEL__",
+      "effort": "medium"
+    },
+    "role.architect": {
+      "model": "__PROVIDER__/__MODEL__",
+      "effort": "high"
+    },
+    "role.supervisor": {
+      "model": "__PROVIDER__/__MODEL__",
+      "effort": "high"
+    },
+    "role.writer": {
+      "model": "__PROVIDER__/__MODEL__",
+      "effort": "medium"
+    }
+  }
+}
